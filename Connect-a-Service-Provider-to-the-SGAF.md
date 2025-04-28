@@ -4,7 +4,6 @@
 > - SGAF Local Metadata: https://ds.sgaf.org.sg/distribution/metadata/sgaf-metadata.xml
 > - SGAF Metadata Signing Certificate: https://ds.sgaf.org.sg/distribution/metadata/updated_metadata_cert.pem
 > - SGAF Discovery Service: https://ds.sgaf.org.sg/discovery/DS
-> - SGAF Proxy Metadata: https://sgaf.singaren.net.sg/simplesaml/module.php/saml/sp/metadata.php/proxy-sp
 
 # Shibboleth v3
 
