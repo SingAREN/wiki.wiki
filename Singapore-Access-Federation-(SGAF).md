@@ -48,7 +48,7 @@ The **SGAF SAML Web Single Sign-On Technology Profile** defines a standard that 
 # Entity Installation
 ## Identity Provder
 
-* [Shibboleth IdP 3](identity-provider-installation-shibboleth)
+* [Shibboleth IdP 3](Identity-Provider-Installation-‐-Shibboleth)
 
 ## Service Provider
 
