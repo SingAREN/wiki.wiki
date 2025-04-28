@@ -21,7 +21,6 @@ SingAREN is the Roaming Operator (RO) for eduroam in Singapore and thus complies
 * [eduroam FreeRADIUS Docker Container](https://github.com/spgreen/eduroam-freeradius-docker)
 
 ## Miscellaneous 
-* [RADIUS Attribute Issues regarding RFC5580](http://www.eduroam.org/downloads/docs/advisory/eduroamOT-admin-advisory-004.pdf)
 * [eduroam service deployment by NTU/CITS](http://archive.singaren.net.sg/library/newsroom/NTU-Eduroam.pdf)
 
 # Contact Us
