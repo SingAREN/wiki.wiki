@@ -40,7 +40,7 @@ Before starting to build and configure the Shibboleth Service Provider, assure t
 	# yum install shibboleth
 	```
 
-# SGAF Registeration
+# SGAF Registration
 Installing a Shibboleth SP only becomes useful after registering the SP into the SGAF.
 
 The registration process is self-explanatory. The key points are:
