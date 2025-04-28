@@ -52,7 +52,7 @@ The **SGAF SAML Web Single Sign-On Technology Profile** defines a standard that 
 
 ## Service Provider
 
-* [Shibboleth SP 3](/SingAREN/wiki/wiki/Service-Provider-Installation:-Shibboleth-3)
-* [SimpleSAMLphp](/SingAREN/wiki/wiki/Service-Provider-Installation:-SimpleSAMLphp)
+* [Shibboleth SP 3](Service-Provider-Installation-‐-Shibboleth-3)
+* [SimpleSAMLphp](Service-Provider-Installation---SimpleSAMLphp)
 # Contact
 Please contact technical-support@singaren.net.sg if you are experiencing any technical issues related to the SGAF.
