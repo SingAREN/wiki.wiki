@@ -7,8 +7,8 @@
 
 # Shibboleth v3
 
-* Shibboleth Service Provider SGAF - [Registration](/singapore-access-federation/service-provider-installation-shibboleth#sgaf-registeration)
-* Shibboleth Service Provider SGAF - [Configuration](/singapore-access-federation/service-provider-installation-shibboleth#sgaf-configuration)
+* Shibboleth Service Provider SGAF - [Registration](/SingAREN/wiki/wiki/Service-Provider-Installation:-Shibboleth-3#sgaf-registration)
+* Shibboleth Service Provider SGAF - [Configuration](/SingAREN/wiki/wiki/Service-Provider-Installation:-Shibboleth-3#sgaf-configuration)
 
 # SimpleSAMLphp
 * Service Provider Installation: SimpleSAMLphp - [Configuration](/singapore-access-federation/service-provider-installation-simplesamlphp#sgaf-configuration).
