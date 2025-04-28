@@ -6,6 +6,6 @@
 
 # Our Services
 * [eduroam](/SingAREN/wiki/wiki/eduroam)
-* [Singapore Access Federation (SGAF)](/singapore-access-federation)
+* [Singapore Access Federation (SGAF)](/SingAREN/wiki/wiki/Singapore-Access-Federation-(SGAF))
 * [FileSender SG](https://filesender2.singaren.net.sg/filesender/)
 * [Database Mirroring](https://www.singaren.net.sg/network-services/database-mirroring/)
