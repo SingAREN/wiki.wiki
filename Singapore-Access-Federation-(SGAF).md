@@ -43,7 +43,7 @@ The **SGAF SAML Web Single Sign-On Technology Profile** defines a standard that 
 
 # Connecting to the SGAF
 * [Connect An Identity Provider To The SGAF](/singapore-access-federation/connect-an-identity-provider-to-the-sgaf)
-* [Connect A Service Provider To The SGAF](/singapore-access-federation/connect-a-service-provider-to-the-sgaf)
+* [Connect A Service Provider To The SGAF](/SingAREN/wiki/wiki/Connect-a-Service-Provider-to-the-SGAF)
 
 # Entity Installation
 ## Identity Provder
