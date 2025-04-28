@@ -42,17 +42,17 @@ The **SGAF SAML Web Single Sign-On Technology Profile** defines a standard that 
 
 
 # Connecting to the SGAF
-* [Connect An Identity Provider To The SGAF](SingAREN/wiki/wiki/Connect-An-Identity-Provider-To-The-SGAF)
-* [Connect A Service Provider To The SGAF](/SingAREN/wiki/wiki/Connect-a-Service-Provider-to-the-SGAF)
+* [Connect An Identity Provider To The SGAF](Connect-An-Identity-Provider-To-The-SGAF)
+* [Connect A Service Provider To The SGAF](Connect-a-Service-Provider-to-the-SGAF)
 
 # Entity Installation
 ## Identity Provder
 
-* [Shibboleth IdP 3](SingAREN/wiki/wiki/identity-provider-installation-shibboleth)
+* [Shibboleth IdP 3](identity-provider-installation-shibboleth)
 
 ## Service Provider
 
-* [Shibboleth SP 3](/SingAREN/wiki/wiki/Service-Provider-Installation:-Shibboleth-3)
-* [SimpleSAMLphp](/SingAREN/wiki/wiki/Service-Provider-Installation:-SimpleSAMLphp)
+* [Shibboleth SP 3](Service-Provider-Installation:-Shibboleth-3)
+* [SimpleSAMLphp](Service-Provider-Installation:-SimpleSAMLphp)
 # Contact
 Please contact technical-support@singaren.net.sg if you are experiencing any technical issues related to the SGAF.
