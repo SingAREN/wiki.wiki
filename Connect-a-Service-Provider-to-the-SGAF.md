@@ -11,8 +11,8 @@
 * Shibboleth Service Provider SGAF - [Configuration](/SingAREN/wiki/wiki/Service-Provider-Installation:-Shibboleth-3#sgaf-configuration)
 
 # SimpleSAMLphp
-* Service Provider Installation: SimpleSAMLphp - [Configuration](/singapore-access-federation/service-provider-installation-simplesamlphp#sgaf-configuration).
-* Service Provider Installation: SimpleSAMLphp - [Registration](/singapore-access-federation/service-provider-installation-simplesamlphp#sgaf-registration).
+* Service Provider Installation: SimpleSAMLphp - [Configuration](/SingAREN/wiki/wiki/Service-Provider-Installation:-SimpleSAMLphp#sgaf-configuration).
+* Service Provider Installation: SimpleSAMLphp - [Registration](/SingAREN/wiki/wiki/Service-Provider-Installation:-SimpleSAMLphp#sgaf-registration).
 
 # ADFS/Azure AD/Other Service Provider Solutions
 
