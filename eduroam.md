@@ -18,7 +18,6 @@ SingAREN is the Roaming Operator (RO) for eduroam in Singapore and thus complies
 
 ## Technical - Additional 
 * [Configuring eduroam for Aruba Wireless Controller and ClearPass RADIUS](https://services.geant.net/sites/cbp/Knowledge_Base/Wireless/Documents/cbp-79_guide_to_configuring_eduroam_using_the_aruba_wireless_controller_and_clearpass.pdf)
-* [Using Windows NPS as RADIUS in eduroam](https://www.uninett.no/sites/default/files/imce/cbp-13_using-windows-nps-as-radius-in-eduroam_final.pdf)
 * [eduroam FreeRADIUS Docker Container](https://github.com/spgreen/eduroam-freeradius-docker)
 
 ## Miscellaneous 
